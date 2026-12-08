@@ -1,0 +1,145 @@
+# 1. PROJECT TITLE
+AmendLens – AI-Powered Indian Constitutional and Legal Awareness Application.
+
+# 2. OVERVIEW
+AmendLens is an AI-powered legal-awareness application designed to help Indian citizens understand the Constitution of India and access reliable constitutional and legal information.
+
+The application supports English and Kannada. It uses document processing, semantic search, retrieval-augmented generation (RAG), and AI-assisted explanations to make legal information easier to find and understand.
+
+Answers must be grounded in verified legal sources and provide references to supporting information.
+
+# 3. PROBLEM STATEMENT
+India has a large and detailed Constitution containing numerous Articles, amendments, schedules, and legal provisions. However, many ordinary citizens find it difficult to understand constitutional rights, duties, legal protections, and government procedures because legal information is often complex, lengthy, and written in difficult language.
+
+Citizens may struggle to identify the correct constitutional Article, understand its meaning, and locate reliable official legal information. Language barriers can make this problem more challenging for people who are more comfortable reading Kannada than English.
+
+Additionally, online legal information may be incomplete, outdated, misleading, or taken out of context. People need a reliable way to explore constitutional information without confusing general legal awareness with professional legal advice.
+
+# 4. USERS
+- Indian citizens
+- College and university students
+- Researchers
+- People interested in constitutional rights and duties
+- English-speaking users
+- Kannada-speaking users
+
+# 5. MUST DO
+- Support English and Kannada.
+- Allow users to search constitutional Articles and legal documents.
+- Process the supplied Constitution PDF.
+- Provide relevant source references and citations.
+- Use retrieval-augmented generation for evidence-grounded answers.
+- Explain legal concepts in understandable language.
+- Display a clear disclaimer.
+- Provide a safe response when sufficient evidence is unavailable.
+- Make the interface mobile-friendly.
+- Maintain a reliable and testable backend.
+
+# 6. MUST NOT DO
+- Never invent constitutional Articles, legal provisions or citations.
+- Never present unsupported AI-generated claims as facts.
+- Never pretend to provide professional legal advice.
+- Never use unverified documents as authoritative legal sources.
+- Never expose API keys or credentials in frontend code.
+- Never send private user information unnecessarily to external services.
+- Never silently modify original source documents.
+- Never use paid APIs or services without my explicit approval.
+
+# 7. GUARDRAILS
+- Ground substantive legal answers in retrieved legal evidence.
+- Validate citations against the actual source documents.
+- Clearly communicate uncertainty.
+- Refuse to fabricate answers when evidence is insufficient.
+- Distinguish educational legal information from professional legal advice.
+- Prefer official Indian government and legal sources.
+- Keep source metadata and document versions traceable.
+- Protect API keys using server-side environment variables.
+- Apply appropriate privacy and security practices.
+
+# 8. UI REQUIREMENTS
+Create a modern, professional, mobile-first interface.
+
+Required screens:
+- Home
+- Constitution Explorer
+- Article Search
+- Ask AmendLens
+- Legal Categories
+- English/Kannada Language Selection
+- Source References
+- About
+- Legal Disclaimer
+
+Design requirements:
+- Navy blue, white and subtle saffron colour palette.
+- Simple navigation.
+- Responsive mobile and desktop layouts.
+- Readable typography.
+- Accessible controls.
+- Clear presentation of citations and source information.
+
+# 9. TECHNICAL CONSTRAINTS
+Planned technologies:
+- Frontend: React, TypeScript, Vite and Tailwind CSS.
+- Mobile application: Capacitor for Android.
+- Backend: Python and FastAPI.
+- Database: SQLite initially.
+- PDF extraction: PyMuPDF.
+- Text processing: Python.
+- Embeddings: BGE-M3.
+- Vector search: FAISS.
+- Keyword search: BM25.
+- AI response generation: Groq API, subject to explicit approval and availability.
+- Model and API credentials must remain on the server.
+- Use environment variables for secrets.
+- Keep original documents in data/raw/.
+- Keep processed documents and indexes separate.
+- Do not install unnecessary packages.
+- Do not introduce paid services without approval.
+
+# 10. DEVELOPMENT PHASES
+
+Phase 0 – Setup
+Initialize project folders, documentation, environment and dependencies.
+
+Phase 1 – Load and clean the data
+Load the Constitution PDF and extract its text using PyMuPDF. Inspect and clean extracted text while preserving source traceability.
+
+Phase 2 – Chunking
+Split the extracted legal content into meaningful chunks. Preserve Article numbers, headings, schedules and document references.
+
+Phase 3 – Embeddings and vector database
+Generate embeddings using BGE-M3 and create a FAISS vector index. Keep keyword indexing separate.
+
+Phase 4 – Retrieval
+Implement hybrid retrieval using BM25 and FAISS. Retrieve relevant evidence for user questions.
+
+Phase 5 – Generation with Groq
+Integrate Groq for answer generation only after relevant evidence has been retrieved. Require answers to use the supplied evidence and provide citations. Keep the API key server-side. Do not enable paid usage without my approval.
+
+Phase 6 – Guardrails
+Implement evidence checks, citation validation, uncertainty handling and safe fallback responses.
+
+Phase 7 – UI
+Build and integrate the React frontend with the FastAPI backend. Support English and Kannada.
+
+Phase 8 – Testing
+Test document processing, search, retrieval, citations, language support, guardrails and frontend/backend integration.
+
+Phase 9 – Deployment
+Deploy the backend and web application using Render where supported. Configure environment variables securely and verify the public deployment. Keep Android APK generation as a separate delivery task using Capacitor.
+
+# 11. DEFINITION OF DONE
+The project will be considered complete when:
+
+1. At least 20 test questions pass the defined correctness and citation checks.
+2. The application is deployed and accessible through a public Render link.
+3. Answers arrive in under 5 seconds once the application and services are warm, under the tested conditions.
+4. Answers are grounded in retrieved legal evidence.
+5. Citations correctly reference the source documents.
+6. English and Kannada functionality works.
+7. Guardrails prevent unsupported legal answers.
+8. The application passes integration and basic security tests.
+
+# 12. IMPORTANT DISCLAIMER
+AmendLens is an educational constitutional and legal-awareness application. It does not replace qualified legal professionals and does not provide professional legal advice.

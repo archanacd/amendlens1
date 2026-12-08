@@ -1,0 +1,15 @@
+{
+  "pdf_filename": "constitution_of_india.pdf",
+  "pdf_path": "data/raw/constitution_of_india.pdf",
+  "file_size_bytes": 2684622,
+  "total_pages": 402,
+  "successfully_processed_pages": 402,
+  "empty_pages": [],
+  "short_pages": [],
+  "possible_scanned_pages": [],
+  "extraction_errors": [],
+  "output_files": [
+    "data/processed/constitution_of_india_pages.json",
+    "data/processed/extraction_report.json"
+  ]
+}

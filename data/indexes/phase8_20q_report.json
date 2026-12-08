@@ -1,0 +1,362 @@
+[
+  {
+    "question": "What is Article 14 equality before law?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00050",
+      "coi_00051",
+      "coi_00052"
+    ],
+    "retrieved_articles": [
+      "14",
+      "14",
+      "16"
+    ],
+    "expected_article": "14",
+    "article_hit": true,
+    "retrieval_seconds": 0.208,
+    "passed": true
+  },
+  {
+    "question": "Explain Article 19 freedom of speech and expression",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00056",
+      "coi_00126",
+      "coi_00202"
+    ],
+    "retrieved_articles": [
+      "19",
+      "102",
+      "191"
+    ],
+    "expected_article": "19",
+    "article_hit": true,
+    "retrieval_seconds": 0.206,
+    "passed": true
+  },
+  {
+    "question": "What does Article 21 say about protection of life and personal liberty?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00059",
+      "coi_00531",
+      "coi_00532"
+    ],
+    "retrieved_articles": [
+      "21",
+      "21",
+      "21"
+    ],
+    "expected_article": "21",
+    "article_hit": true,
+    "retrieval_seconds": 0.231,
+    "passed": true
+  },
+  {
+    "question": "What is Article 15 prohibition of discrimination?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00050",
+      "coi_00063",
+      "coi_00064"
+    ],
+    "retrieved_articles": [
+      "15",
+      "23",
+      "24"
+    ],
+    "expected_article": "15",
+    "article_hit": true,
+    "retrieval_seconds": 0.204,
+    "passed": true
+  },
+  {
+    "question": "What is Article 17 abolition of untouchability?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00054",
+      "coi_00055",
+      "coi_00053"
+    ],
+    "retrieved_articles": [
+      "17",
+      "18",
+      "16"
+    ],
+    "expected_article": "17",
+    "article_hit": true,
+    "retrieval_seconds": 0.207,
+    "passed": true
+  },
+  {
+    "question": "What are Directive Principles of State Policy?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00074",
+      "coi_00069",
+      "coi_00077"
+    ],
+    "retrieved_articles": [
+      null,
+      "31",
+      "39"
+    ],
+    "expected_article": null,
+    "article_hit": true,
+    "retrieval_seconds": 0.197,
+    "passed": true
+  },
+  {
+    "question": "What does Article 44 say about Uniform Civil Code?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00080",
+      "coi_00541",
+      "coi_00350"
+    ],
+    "retrieved_articles": [
+      "44",
+      "65",
+      "310"
+    ],
+    "expected_article": "44",
+    "article_hit": true,
+    "retrieval_seconds": 0.205,
+    "passed": true
+  },
+  {
+    "question": "What is Article 40 organisation of village panchayats?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00078",
+      "coi_00254",
+      "coi_00255"
+    ],
+    "retrieved_articles": [
+      "40",
+      "243B",
+      "243C"
+    ],
+    "expected_article": "40",
+    "article_hit": true,
+    "retrieval_seconds": 0.211,
+    "passed": true
+  },
+  {
+    "question": "What are Fundamental Duties under Article 51A?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00084",
+      "coi_00083",
+      "coi_00543"
+    ],
+    "retrieved_articles": [
+      "51A",
+      "51",
+      "65"
+    ],
+    "expected_article": "51A",
+    "article_hit": true,
+    "retrieval_seconds": 0.205,
+    "passed": true
+  },
+  {
+    "question": "List the fundamental duties of citizens",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00084",
+      "coi_00080",
+      "coi_00326"
+    ],
+    "retrieved_articles": [
+      "51A",
+      "44",
+      "277"
+    ],
+    "expected_article": null,
+    "article_hit": true,
+    "retrieval_seconds": 0.191,
+    "passed": true
+  },
+  {
+    "question": "What are constitutional remedies under Article 32?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00071",
+      "coi_00070",
+      "coi_00233"
+    ],
+    "retrieved_articles": [
+      "32",
+      "731D",
+      "225"
+    ],
+    "expected_article": "32",
+    "article_hit": true,
+    "retrieval_seconds": 0.204,
+    "passed": true
+  },
+  {
+    "question": "What is Article 226 power of High Courts to issue writs?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00232",
+      "coi_00160",
+      "coi_00071"
+    ],
+    "retrieved_articles": [
+      "226",
+      "138",
+      "32"
+    ],
+    "expected_article": "226",
+    "article_hit": true,
+    "retrieval_seconds": 0.215,
+    "passed": true
+  },
+  {
+    "question": "What is Article 352 Proclamation of Emergency?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00400",
+      "coi_00402",
+      "coi_00401"
+    ],
+    "retrieved_articles": [
+      "352",
+      "352",
+      "352"
+    ],
+    "expected_article": "352",
+    "article_hit": true,
+    "retrieval_seconds": 0.209,
+    "passed": true
+  },
+  {
+    "question": "What are state emergency provisions under Article 356?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00404",
+      "coi_00408",
+      "coi_00403"
+    ],
+    "retrieved_articles": [
+      "356",
+      "358",
+      "353"
+    ],
+    "expected_article": "356",
+    "article_hit": true,
+    "retrieval_seconds": 0.256,
+    "passed": true
+  },
+  {
+    "question": "What is Article 360 financial emergency?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00412",
+      "coi_00403",
+      "coi_00408"
+    ],
+    "retrieved_articles": [
+      "360",
+      "353",
+      "358"
+    ],
+    "expected_article": "360",
+    "article_hit": true,
+    "retrieval_seconds": 0.189,
+    "passed": true
+  },
+  {
+    "question": "What is Article 124 Supreme Court of India?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00145",
+      "coi_00226",
+      "coi_00156"
+    ],
+    "retrieved_articles": [
+      "124",
+      "216",
+      "131"
+    ],
+    "expected_article": "124",
+    "article_hit": true,
+    "retrieval_seconds": 0.2,
+    "passed": true
+  },
+  {
+    "question": "What is Article 324 Election Commission of India?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00369",
+      "coi_00370",
+      "coi_00265"
+    ],
+    "retrieved_articles": [
+      "324",
+      "326",
+      "243K"
+    ],
+    "expected_article": "324",
+    "article_hit": true,
+    "retrieval_seconds": 0.221,
+    "passed": true
+  },
+  {
+    "question": "ಜೀವ ಮತ್ತು ವೈಯಕ್ತಿಕ ಸ್ವಾತಂತ್ರ್ಯದ ರಕ್ಷಣೆ (ವಿಧಿ 21)",
+    "language": "kn",
+    "retrieved_chunks": [
+      "coi_00059",
+      "coi_00493",
+      "coi_00531"
+    ],
+    "retrieved_articles": [
+      "21",
+      "21",
+      "21"
+    ],
+    "expected_article": "21",
+    "article_hit": true,
+    "retrieval_seconds": 0.208,
+    "passed": true
+  },
+  {
+    "question": "ಸಮಾನತೆಯ ಹಕ್ಕು ಮತ್ತು ಕಾನೂನಿನ ಮುಂದೆ ಸಮಾನತೆ",
+    "language": "kn",
+    "retrieved_chunks": [
+      "coi_00077",
+      "coi_00050",
+      "coi_00052"
+    ],
+    "retrieved_articles": [
+      "39",
+      "14",
+      "16"
+    ],
+    "expected_article": null,
+    "article_hit": true,
+    "retrieval_seconds": 0.224,
+    "passed": true
+  },
+  {
+    "question": "What is the speed limit on Indian national highways?",
+    "language": "en",
+    "retrieved_chunks": [
+      "coi_00532",
+      "coi_00311",
+      "coi_00534"
+    ],
+    "retrieved_articles": [
+      "21",
+      "257",
+      "21"
+    ],
+    "expected_article": null,
+    "article_hit": true,
+    "retrieval_seconds": 0.239,
+    "passed": true
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "input_file": "data/processed/constitution_of_india_pages.json",
+  "output_chunks_file": "data/processed/constitution_of_india_chunks.jsonl",
+  "total_chunks": 589,
+  "total_input_chars": 837571,
+  "total_output_chars": 837571,
+  "exact_char_count_match": true,
+  "chunks_without_article_number": 109,
+  "chunks_without_part": 2
+}
